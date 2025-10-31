@@ -1,5 +1,7 @@
-## 👋
-Hi, I'm Pedro! I'm a UI/UX designer and data enthusiast, currently working at TIM Brasil. I love coding, automating processes, and creating clean, functional interfaces.
+<img width="1700" height="460" alt="Image" src="https://github.com/user-attachments/assets/bf42db7d-0a31-43c8-994c-e506b559f16e" />👋
+Hi, I'm Pedro! Welcome to my GitHub profile! I’m currently working at **TIM Brasil** in ICT & Wholesale Implementation. I love **automation, data analysis, BI dashboards, and front-end development**.
+##
+I'll be sharing some projects I'm currently working on at TIM, so I can save them here in.
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.com/users/Bianchi!!) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/bianchi.png) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/pedrocsbianchi) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pedrobianchi07@gmail.com) 
